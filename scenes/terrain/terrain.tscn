@@ -1,0 +1,55 @@
+[gd_scene format=4 uid="uid://ckr3yl8y0fg3d"]
+
+[ext_resource type="Texture2D" uid="uid://bgtpa5kn2drt2" path="res://scenes/terrain/spritesheet-backgrounds-default.png" id="1_hn2sr"]
+[ext_resource type="Texture2D" uid="uid://do3h1jgf8sd6c" path="res://scenes/terrain/spritesheet-tiles-default.png" id="2_5ibnn"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5ibnn"]
+texture = ExtResource("1_hn2sr")
+texture_region_size = Vector2i(256, 256)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+3:3/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_v5vfr"]
+tile_size = Vector2i(256, 256)
+sources/2 = SubResource("TileSetAtlasSource_5ibnn")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mmmjq"]
+texture = ExtResource("2_5ibnn")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 16, -32, 16)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 16, -32, 16)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 16, -32, 16)
+
+[sub_resource type="TileSet" id="TileSet_iytbh"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_mmmjq")
+
+[node name="Terrain" type="Node2D" unique_id=1516260139]
+
+[node name="TileMapLayerB" type="TileMapLayer" parent="." unique_id=1296198839]
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAABAAAAAgAAAAAAAAACAAAAAgAAAAAAAAADAAAAAgAAAAAAAAAEAAAAAgAAAAAAAAAFAAAAAgAAAAAAAAAGAAAAAgAAAAAAAAAHAAAAAgAAAAAAAAAAAAEAAgABAAEAAAABAAEAAgACAAEAAAACAAEAAgADAAEAAAADAAEAAgABAAEAAAAEAAEAAgACAAEAAAAFAAEAAgADAAEAAAAGAAEAAgABAAEAAAAHAAEAAgACAAEAAAAAAAIAAgABAAMAAAABAAIAAgABAAMAAAABAAMAAgABAAMAAAACAAMAAgABAAMAAAADAAMAAgABAAMAAAAEAAMAAgABAAMAAAAFAAMAAgABAAMAAAAGAAMAAgABAAMAAAAHAAMAAgABAAMAAAAHAAQAAgABAAMAAAAGAAQAAgABAAMAAAAFAAQAAgABAAMAAAAEAAQAAgABAAMAAAADAAQAAgABAAMAAAACAAQAAgABAAMAAAABAAQAAgABAAMAAAAAAAQAAgABAAMAAAAAAAMAAgABAAMAAAACAAIAAgABAAMAAAADAAIAAgABAAMAAAAEAAIAAgABAAMAAAAFAAIAAgABAAMAAAAGAAIAAgABAAMAAAAHAAIAAgABAAMAAAA=")
+tile_set = SubResource("TileSet_v5vfr")
+
+[node name="TileMapLayerF" type="TileMapLayer" parent="." unique_id=307710039]
+position = Vector2(0, -1)
+tile_map_data = PackedByteArray("AAAEAAoAAAABAAAAAAAFAAoAAAACAAAAAAAGAAoAAAACAAAAAAAHAAoAAAACAAAAAAAIAAoAAAADAAAAAAAAABAAAAAAAAAAAAABABAAAAAAAAAAAAACABAAAAAAAAAAAAADABAAAAAAAAAAAAAEABAAAAAAAAAAAAAFABAAAAAAAAAAAAAGABAAAAAAAAAAAAAHABAAAAAAAAAAAAAIABAAAAAAAAAAAAAJABAAAAAAAAAAAAAKABAAAAAAAAAAAAALABAAAAAAAAAAAAAMABAAAAAAAAAAAAANABAAAAAAAAAAAAAOABAAAAAAAAAAAAAPABAAAAAAAAAAAAAQABAAAAAAAAAAAAARABAAAAAAAAAAAAASABAAAAAAAAAAAAATABAAAAAAAAAAAAAUABAAAAAAAAAAAAAVABAAAAAAAAAAAAAWABAAAAAAAAAAAAAXABAAAAAAAAAAAAAYABAAAAAAAAAAAAAZABAAAAAAAAAAAAAaABAAAAAAAAAAAAAbABAAAAAAAAAAAAAcABAAAAAAAAAAAAAdABAAAAAAAAAAAAAeABAAAAAAAAAAAAAfABAAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_iytbh")

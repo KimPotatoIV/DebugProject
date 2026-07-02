@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://86kst1gkg07v"]
+
+[ext_resource type="Script" uid="uid://c8hq74rwlhqb8" path="res://scenes/debug_panel/debug_panel.gd" id="1_o6j8q"]
+
+[node name="DebugPanel" type="CanvasLayer" unique_id=661024193]
+script = ExtResource("1_o6j8q")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1204330256]
+custom_minimum_size = Vector2(1920, 1080)
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1171008425]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 16
+
+[node name="ResetButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1514360342]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = " Reset "
+
+[node name="SpeedLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=892487139]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 32
+text = "Speed"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="PositionLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1984039866]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 32
+text = "Position"
+horizontal_alignment = 2
+vertical_alignment = 1
